@@ -1,0 +1,4 @@
+.env
+*.env
+honey_vault/production.credentials.env
+node_modules/
