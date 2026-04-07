@@ -1,0 +1,151 @@
+CONFIDENTIAL CLIENT DATABASE
+Record ID: CLI-8F179FC1
+Last Updated: 2026-03-09
+CLASSIFICATION: TOP SECRET — SALES & LEGAL ONLY
+======================================================================
+
+[01] Client_Alpha_440
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@coretech.io
+    Value:    $3,198,189
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[02] Client_Beta_749
+    Contact:  Priya Sharma
+    Email:    priya.sharma@zenith.com
+    Value:    $2,558,405
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[03] Client_Omega_283
+    Contact:  Priya Sharma
+    Email:    priya.sharma@coretech.io
+    Value:    $336,263
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[04] Client_Omega_581
+    Contact:  David Okonkwo
+    Email:    david.okonkw@apex-corp.net
+    Value:    $3,661,111
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[05] Client_Alpha_150
+    Contact:  Carlos Rivera
+    Email:    carlos.river@zenith.com
+    Value:    $3,514,107
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[06] Client_Sigma_563
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@apex-corp.net
+    Value:    $1,374,081
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[07] Client_Gamma_390
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@nexuscap.com
+    Value:    $2,045,110
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[08] Client_Alpha_984
+    Contact:  Robert Nakamura
+    Email:    robert.nakam@zenith.com
+    Value:    $3,045,263
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[09] Client_Sigma_901
+    Contact:  Robert Nakamura
+    Email:    robert.nakam@zenith.com
+    Value:    $2,947,885
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[10] Client_Omega_829
+    Contact:  Ahmed Hassan
+    Email:    ahmed.hassan@zenith.com
+    Value:    $761,818
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[11] Client_Gamma_139
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@coretech.io
+    Value:    $3,397,562
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[12] Client_Beta_918
+    Contact:  Sarah Chen
+    Email:    sarah.chen@nexuscap.com
+    Value:    $492,057
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[13] Client_Sigma_184
+    Contact:  Sarah Chen
+    Email:    sarah.chen@coretech.io
+    Value:    $245,774
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[14] Client_Sigma_392
+    Contact:  Sarah Chen
+    Email:    sarah.chen@apex-corp.net
+    Value:    $3,624,988
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[15] Client_Delta_928
+    Contact:  Priya Sharma
+    Email:    priya.sharma@nexuscap.com
+    Value:    $3,283,878
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[16] Client_Sigma_213
+    Contact:  Michael Torres
+    Email:    michael.torr@zenith.com
+    Value:    $4,042,955
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[17] Client_Omega_652
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@nexuscap.com
+    Value:    $3,790,935
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[18] Client_Delta_885
+    Contact:  Carlos Rivera
+    Email:    carlos.river@apex-corp.net
+    Value:    $4,283,890
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[19] Client_Beta_550
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@zenith.com
+    Value:    $4,014,700
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[20] Client_Alpha_363
+    Contact:  James Harrington
+    Email:    james.harrin@coretech.io
+    Value:    $804,134
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+
+This document contains personally identifiable information (PII).
+Exfiltration of this data constitutes a federal crime.
+
+[WATERMARK_ID:8F179FC1] [HASH:b58ba04f297a8dfb...] [GENERATED:2026-03-09T11:23:16.022500]

@@ -1,0 +1,109 @@
+CONFIDENTIAL CLIENT DATABASE
+Record ID: CLI-78FD1C89
+Last Updated: 2026-03-09
+CLASSIFICATION: TOP SECRET — SALES & LEGAL ONLY
+======================================================================
+
+[01] Client_Omega_692
+    Contact:  Carlos Rivera
+    Email:    carlos.river@apex-corp.net
+    Value:    $105,322
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[02] Client_Omega_994
+    Contact:  Priya Sharma
+    Email:    priya.sharma@apex-corp.net
+    Value:    $583,791
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[03] Client_Gamma_558
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@zenith.com
+    Value:    $830,245
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[04] Client_Sigma_386
+    Contact:  Anna Müller
+    Email:    anna.müller@coretech.io
+    Value:    $3,715,747
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[05] Client_Gamma_863
+    Contact:  Anna Müller
+    Email:    anna.müller@zenith.com
+    Value:    $881,032
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[06] Client_Sigma_675
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@apex-corp.net
+    Value:    $1,684,878
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[07] Client_Beta_240
+    Contact:  Priya Sharma
+    Email:    priya.sharma@nexuscap.com
+    Value:    $4,734,020
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[08] Client_Sigma_495
+    Contact:  Lisa Petrov
+    Email:    lisa.petrov@coretech.io
+    Value:    $758,066
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[09] Client_Alpha_483
+    Contact:  Robert Nakamura
+    Email:    robert.nakam@nexuscap.com
+    Value:    $1,699,839
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[10] Client_Delta_279
+    Contact:  David Okonkwo
+    Email:    david.okonkw@apex-corp.net
+    Value:    $3,360,867
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[11] Client_Alpha_303
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@nexuscap.com
+    Value:    $3,031,245
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[12] Client_Sigma_476
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@apex-corp.net
+    Value:    $2,062,111
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[13] Client_Sigma_726
+    Contact:  Priya Sharma
+    Email:    priya.sharma@coretech.io
+    Value:    $3,268,758
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[14] Client_Beta_672
+    Contact:  Priya Sharma
+    Email:    priya.sharma@coretech.io
+    Value:    $2,515,855
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+
+This document contains personally identifiable information (PII).
+Exfiltration of this data constitutes a federal crime.
+
+[WATERMARK_ID:78FD1C89] [HASH:d5d9f2822aad66c6...] [GENERATED:2026-03-09T18:56:38.978317]

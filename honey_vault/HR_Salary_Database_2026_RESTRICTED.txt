@@ -1,0 +1,31 @@
+CONFIDENTIAL SALARY DATABASE — HR RESTRICTED
+Export ID: SAL-FD7A1823
+Generated: 2026-03-09
+============================================================
+Employee Name             Role                                 Salary      Bonus Dept           
+-----------------------------------------------------------------------------------------------
+Lisa Petrov               Security Analyst               $   134,716 $  62,071 Sales          
+Sarah Chen                DevOps Lead                    $   154,589 $  37,025 Product        
+Jennifer Walsh            Data Scientist                 $   103,943 $  23,596 Operations     
+Ahmed Hassan              Security Analyst               $   123,048 $  48,379 Operations     
+James Harrington          Data Scientist                 $   294,357 $  33,625 Sales          
+Emma Blackwood            CTO                            $   141,502 $  17,653 Finance        
+Carlos Rivera             Director of Sales              $   105,941 $  30,479 Engineering    
+Anna Müller               Security Analyst               $   160,794 $  36,383 Sales          
+Carlos Rivera             VP Engineering                 $   186,974 $  74,545 Engineering    
+Lisa Petrov               Product Manager                $   293,768 $  53,697 Operations     
+Lisa Petrov               Senior Engineer                $   252,773 $  71,967 Product        
+Priya Sharma              CTO                            $   161,864 $  73,703 Finance        
+Priya Sharma              Director of Sales              $   227,529 $  61,252 Engineering    
+Ahmed Hassan              Data Scientist                 $   110,091 $  65,349 Sales          
+Jennifer Walsh            DevOps Lead                    $   183,107 $  43,944 Security       
+Lisa Petrov               Product Manager                $   198,068 $  59,552 Engineering    
+Ahmed Hassan              Senior Engineer                $   155,648 $  20,219 Sales          
+Sarah Chen                Data Scientist                 $   260,529 $   6,792 Sales          
+David Okonkwo             ML Engineer                    $   281,985 $  71,505 Security       
+
+Total Headcount: 21
+Total Salary Spend: $7,688,498
+WARNING: This file is monitored. Unauthorized access will be prosecuted.
+
+[WATERMARK_ID:FD7A1823] [HASH:d8601511982db886...] [GENERATED:2026-03-09T18:56:38.931155]

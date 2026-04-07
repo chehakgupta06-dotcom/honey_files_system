@@ -1,0 +1,62 @@
+{
+  "HR_Salary_Database_2026_RESTRICTED.txt": {
+    "file_id": "FD7A1823",
+    "name": "HR_Salary_Database_2026_RESTRICTED.txt",
+    "type": "salary",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\HR_Salary_Database_2026_RESTRICTED.txt",
+    "watermark": "d8601511982db886205cf55e2a2cb6ce0a0c33bdebac1e10e79c7a5511086349",
+    "created": "2026-03-09T18:56:38.939231",
+    "size": 2365,
+    "status": "deployed"
+  },
+  "production.credentials.env": {
+    "file_id": "786DD9AB",
+    "name": "production.credentials.env",
+    "type": "credentials",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\production.credentials.env",
+    "watermark": "ce167678b9258f4ac48b24c50f8cb3998a4b8362cd603d13c288a2617a936ec0",
+    "created": "2026-03-09T18:56:39.028221",
+    "size": 1103,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_8F179FC1.txt": {
+    "file_id": "8F179FC1",
+    "name": "Client_Master_List_CONFIDENTIAL_8F179FC1.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_8F179FC1.txt",
+    "watermark": "b58ba04f297a8dfb06d008679c47e3f354690376887bbe89145504973d378e3d",
+    "created": "2026-03-09T11:23:16.026375",
+    "size": 4055,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_0A7D56F6.txt": {
+    "file_id": "0A7D56F6",
+    "name": "Client_Master_List_CONFIDENTIAL_0A7D56F6.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_0A7D56F6.txt",
+    "watermark": "4a9cefda8b3955a7393f927baddef63eaa5c2a3899a2179385b2c80d465d34d2",
+    "created": "2026-03-09T17:30:00.820874",
+    "size": 3275,
+    "status": "deployed"
+  },
+  "Q3_Executive_Report_2024_CONFIDENTIAL.txt": {
+    "file_id": "FF3A95CE",
+    "name": "Q3_Executive_Report_2024_CONFIDENTIAL.txt",
+    "type": "report",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Q3_Executive_Report_2024_CONFIDENTIAL.txt",
+    "watermark": "69971f6a3d90cd335f45aa5846f05df490a5d9d06478f56e389346a1d1a26a6e",
+    "created": "2026-03-09T18:56:38.879677",
+    "size": 1130,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_78FD1C89.txt": {
+    "file_id": "78FD1C89",
+    "name": "Client_Master_List_CONFIDENTIAL_78FD1C89.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_78FD1C89.txt",
+    "watermark": "d5d9f2822aad66c646b5f1d9a7c8b06a4fe77729da88076d396c0f403e1a6083",
+    "created": "2026-03-09T18:56:38.983403",
+    "size": 2930,
+    "status": "deployed"
+  }
+}

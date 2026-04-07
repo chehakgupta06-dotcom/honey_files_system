@@ -1,0 +1,35 @@
+[2026-03-09T11:23:16.131661] [INFO] GENERATION | User: admin | File: 3 honey files generated | Action: CREATE | Types: salary, credentials, client_list
+[2026-03-09T11:23:22.511221] [INFO] SYSTEM | User: admin | File: monitor | Action: START | Monitoring started on C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault
+[2026-03-09T11:23:26.003949] [CRITICAL] INTRUSION | User: intruder_user | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: OPEN | [DEMO] Simulated OPEN access by intruder_user on honey file HR_Salary_Database_2026_RESTRICTED.txt
+⚠️  ALERT [ALT-70C4749C] [2026-03-09T11:23:25.975837] HONEY FILE TRIGGERED | User: intruder_user | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: OPEN | Severity: CRITICAL
+[2026-03-09T11:23:37.318335] [INFO] VERIFICATION | User: investigator | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: VERIFY | Watermark verification: MATCHED
+[2026-03-09T11:29:07.897712] [CRITICAL] TAMPER | User: cheha | File: production.credentials.env | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\production.credentials.env
+⚠️  ALERT [ALT-ABE824A8] [2026-03-09T11:29:07.874549] HONEY FILE TRIGGERED | User: cheha | File: production.credentials.env | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T11:29:07.952336] [CRITICAL] TAMPER | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\HR_Salary_Database_2026_RESTRICTED.txt
+⚠️  ALERT [ALT-D15566C2] [2026-03-09T11:29:07.931110] HONEY FILE TRIGGERED | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T11:29:08.035922] [CRITICAL] TAMPER | User: cheha | File: Client_Master_List_CONFIDENTIAL_8F179FC1.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\Client_Master_List_CONFIDENTIAL_8F179FC1.txt
+⚠️  ALERT [ALT-4F4456E0] [2026-03-09T11:29:08.011901] HONEY FILE TRIGGERED | User: cheha | File: Client_Master_List_CONFIDENTIAL_8F179FC1.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T11:39:59.046610] [INFO] SYSTEM | User: admin | File: monitor | Action: STOP | Monitoring stopped by admin
+[2026-03-09T17:30:00.874142] [INFO] GENERATION | User: admin | File: 3 honey files generated | Action: CREATE | Types: salary, credentials, client_list
+[2026-03-09T17:30:04.850439] [INFO] SYSTEM | User: admin | File: monitor | Action: START | Monitoring started on C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault
+[2026-03-09T17:30:15.015746] [CRITICAL] INTRUSION | User: intruder_user | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: OPEN | [DEMO] Simulated OPEN access by intruder_user on honey file HR_Salary_Database_2026_RESTRICTED.txt
+⚠️  ALERT [ALT-03A91D7D] [2026-03-09T17:30:14.978612] HONEY FILE TRIGGERED | User: intruder_user | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: OPEN | Severity: CRITICAL
+[2026-03-09T17:30:27.624231] [INFO] VERIFICATION | User: investigator | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: VERIFY | Watermark verification: MATCHED
+[2026-03-09T17:34:15.532118] [CRITICAL] TAMPER | User: cheha | File: Client_Master_List_CONFIDENTIAL_0A7D56F6.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\Client_Master_List_CONFIDENTIAL_0A7D56F6.txt
+⚠️  ALERT [ALT-079B2A94] [2026-03-09T17:34:15.491645] HONEY FILE TRIGGERED | User: cheha | File: Client_Master_List_CONFIDENTIAL_0A7D56F6.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T17:34:15.616730] [CRITICAL] TAMPER | User: cheha | File: production.credentials.env | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\production.credentials.env
+⚠️  ALERT [ALT-F6846E62] [2026-03-09T17:34:15.583921] HONEY FILE TRIGGERED | User: cheha | File: production.credentials.env | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T17:34:15.697325] [CRITICAL] TAMPER | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\HR_Salary_Database_2026_RESTRICTED.txt
+⚠️  ALERT [ALT-4BD752E5] [2026-03-09T17:34:15.663871] HONEY FILE TRIGGERED | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T18:56:39.068442] [INFO] GENERATION | User: admin | File: 4 honey files generated | Action: CREATE | Types: report, salary, client_list, credentials
+[2026-03-09T18:57:09.538865] [INFO] SYSTEM | User: admin | File: monitor | Action: START | Monitoring started on C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault
+[2026-03-09T19:02:12.640003] [CRITICAL] TAMPER | User: cheha | File: Client_Master_List_CONFIDENTIAL_78FD1C89.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\Client_Master_List_CONFIDENTIAL_78FD1C89.txt
+⚠️  ALERT [ALT-35E65D07] [2026-03-09T19:02:12.617337] HONEY FILE TRIGGERED | User: cheha | File: Client_Master_List_CONFIDENTIAL_78FD1C89.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T19:02:12.685126] [CRITICAL] TAMPER | User: cheha | File: Q3_Executive_Report_2024_CONFIDENTIAL.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\Q3_Executive_Report_2024_CONFIDENTIAL.txt
+⚠️  ALERT [ALT-CC772D3C] [2026-03-09T19:02:12.665265] HONEY FILE TRIGGERED | User: cheha | File: Q3_Executive_Report_2024_CONFIDENTIAL.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T19:02:12.736428] [CRITICAL] TAMPER | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\HR_Salary_Database_2026_RESTRICTED.txt
+⚠️  ALERT [ALT-3EE99221] [2026-03-09T19:02:12.712705] HONEY FILE TRIGGERED | User: cheha | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T19:02:12.786824] [CRITICAL] TAMPER | User: cheha | File: production.credentials.env | Action: MODIFIED | File MODIFIED: C:\Users\cheha\OneDrive\Desktop\honey_files_system\honey_vault\production.credentials.env
+⚠️  ALERT [ALT-63E72E5F] [2026-03-09T19:02:12.764833] HONEY FILE TRIGGERED | User: cheha | File: production.credentials.env | Action: MODIFIED | Severity: CRITICAL
+[2026-03-09T19:10:58.876012] [INFO] SYSTEM | User: admin | File: monitor | Action: STOP | Monitoring stopped by admin
+[2026-03-09T23:34:54.496237] [INFO] VERIFICATION | User: investigator | File: HR_Salary_Database_2026_RESTRICTED.txt | Action: VERIFY | Watermark verification: MATCHED

@@ -1,0 +1,123 @@
+CONFIDENTIAL CLIENT DATABASE
+Record ID: CLI-0A7D56F6
+Last Updated: 2026-03-09
+CLASSIFICATION: TOP SECRET — SALES & LEGAL ONLY
+======================================================================
+
+[01] Client_Alpha_714
+    Contact:  David Okonkwo
+    Email:    david.okonkw@apex-corp.net
+    Value:    $3,942,719
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[02] Client_Sigma_445
+    Contact:  James Harrington
+    Email:    james.harrin@apex-corp.net
+    Value:    $1,761,145
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[03] Client_Omega_370
+    Contact:  Priya Sharma
+    Email:    priya.sharma@zenith.com
+    Value:    $3,696,302
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[04] Client_Omega_280
+    Contact:  Anna Müller
+    Email:    anna.müller@nexuscap.com
+    Value:    $1,307,324
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[05] Client_Delta_401
+    Contact:  David Okonkwo
+    Email:    david.okonkw@zenith.com
+    Value:    $3,564,920
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[06] Client_Gamma_149
+    Contact:  Michael Torres
+    Email:    michael.torr@zenith.com
+    Value:    $3,244,451
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[07] Client_Omega_472
+    Contact:  Anna Müller
+    Email:    anna.müller@zenith.com
+    Value:    $3,868,649
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[08] Client_Delta_183
+    Contact:  Anna Müller
+    Email:    anna.müller@apex-corp.net
+    Value:    $703,759
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[09] Client_Delta_196
+    Contact:  Priya Sharma
+    Email:    priya.sharma@zenith.com
+    Value:    $2,770,634
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[10] Client_Alpha_432
+    Contact:  Priya Sharma
+    Email:    priya.sharma@apex-corp.net
+    Value:    $2,308,415
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[11] Client_Alpha_564
+    Contact:  Michael Torres
+    Email:    michael.torr@apex-corp.net
+    Value:    $3,454,702
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[12] Client_Beta_862
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@nexuscap.com
+    Value:    $3,430,152
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[13] Client_Alpha_801
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@coretech.io
+    Value:    $2,664,647
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[14] Client_Delta_421
+    Contact:  Sarah Chen
+    Email:    sarah.chen@coretech.io
+    Value:    $2,318,586
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[15] Client_Beta_943
+    Contact:  Anna Müller
+    Email:    anna.müller@zenith.com
+    Value:    $1,933,590
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[16] Client_Beta_825
+    Contact:  Sarah Chen
+    Email:    sarah.chen@coretech.io
+    Value:    $92,334
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+
+This document contains personally identifiable information (PII).
+Exfiltration of this data constitutes a federal crime.
+
+[WATERMARK_ID:0A7D56F6] [HASH:4a9cefda8b3955a7...] [GENERATED:2026-03-09T17:30:00.813900]
